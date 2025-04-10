@@ -1,24 +1,40 @@
-"""
-С помощью команды ps можно посмотреть список запущенных процессов.
-С флагами aux эта команда выведет информацию обо всех процессах, запущенных в системе.
+def get_summary_rss(file_path: str) -> str:
+    """Вычисляет суммарный объём потребляемой памяти из файла с выводом команды ps aux.
 
-Запустите эту команду и сохраните выданный результат в файл:
+    Читает файл, парсит значения RSS (память в байтах) для каждого процесса,
+    суммирует их и конвертирует в человеко читаемый формат (Б, Кб, Мб, Гб).
 
-$ ps aux > output_file.txt
+    Args:
+        file_path: Путь к файлу с выводом команды ps aux.
 
-Столбец RSS показывает информацию о потребляемой памяти в байтах.
+    Returns:
+        Строка с суммарным объёмом памяти в человеко читаемом формате.
+    """
+    total_bytes = 0
 
-Напишите функцию get_summary_rss, которая на вход принимает путь до файла с результатом выполнения команды ps aux,
-а возвращает суммарный объём потребляемой памяти в человекочитаемом формате.
-Это означает, что ответ надо перевести в байты, килобайты, мегабайты и так далее.
-"""
+    try:
+        with open(file_path, 'r', encoding='utf-8') as file:
+            # Пропускаем заголовок и читаем остальные строки
+            for line in file.readlines()[1:]:
+                columns = line.split()
+                # RSS находится в 5-м столбце (индекс 5, если считать с 0)
+                rss_kb = int(columns[5])
+                total_bytes += rss_kb * 1024  # Переводим килобайты в байты
+    except FileNotFoundError:
+        return "Файл не найден"
+    except (IndexError, ValueError):
+        return "Ошибка при обработке файла"
 
-
-def get_summary_rss(ps_output_file_path: str) -> str:
-    ...
+    # Конвертируем байты в человеко читаемый формат
+    for unit in ['Б', 'Кб', 'Мб', 'Гб', 'Тб']:
+        if total_bytes < 1024:
+            return f"{total_bytes} {unit}"
+        total_bytes /= 1024
+    return f"{total_bytes} Пб"
 
 
 if __name__ == '__main__':
-    path: str = 'PATH_TO_OUTPUT_FILE'
-    summary_rss: str = get_summary_rss(path)
-    print(summary_rss)
+    # Путь к файлу с выводом команды ps aux
+    output_file_path = 'output_file.txt'
+    result = get_summary_rss(output_file_path)
+    print(f"Суммарный объём потребляемой памяти: {result}")
