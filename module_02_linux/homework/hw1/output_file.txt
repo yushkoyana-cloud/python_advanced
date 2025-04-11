@@ -1,0 +1,213 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.2  23216  9664 ?        Ss   22:06   0:02 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    22:06   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    22:06   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-slub_flushwq]
+root           7  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/0:0H-events_highpri]
+root          12  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-mm_percpu_wq]
+root          13  0.0  0.0      0     0 ?        I    22:06   0:00 [rcu_tasks_kthread]
+root          14  0.0  0.0      0     0 ?        I    22:06   0:00 [rcu_tasks_rude_kthread]
+root          15  0.0  0.0      0     0 ?        I    22:06   0:00 [rcu_tasks_trace_kthread]
+root          16  0.0  0.0      0     0 ?        S    22:06   0:00 [ksoftirqd/0]
+root          17  0.0  0.0      0     0 ?        I    22:06   0:01 [rcu_preempt]
+root          18  0.0  0.0      0     0 ?        S    22:06   0:00 [rcu_exp_par_gp_kthread_worker/0]
+root          19  0.0  0.0      0     0 ?        S    22:06   0:00 [rcu_exp_gp_kthread_worker]
+root          20  0.0  0.0      0     0 ?        S    22:06   0:00 [migration/0]
+root          21  0.0  0.0      0     0 ?        S    22:06   0:00 [idle_inject/0]
+root          22  0.0  0.0      0     0 ?        S    22:06   0:00 [cpuhp/0]
+root          23  0.0  0.0      0     0 ?        S    22:06   0:00 [cpuhp/1]
+root          24  0.0  0.0      0     0 ?        S    22:06   0:00 [idle_inject/1]
+root          25  0.0  0.0      0     0 ?        S    22:06   0:00 [migration/1]
+root          26  0.0  0.0      0     0 ?        S    22:06   0:00 [ksoftirqd/1]
+root          29  0.0  0.0      0     0 ?        S    22:06   0:00 [kdevtmpfs]
+root          30  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-inet_frag_wq]
+root          32  0.0  0.0      0     0 ?        S    22:06   0:00 [kauditd]
+root          33  0.0  0.0      0     0 ?        S    22:06   0:00 [khungtaskd]
+root          34  0.0  0.0      0     0 ?        S    22:06   0:00 [oom_reaper]
+root          36  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-writeback]
+root          37  0.0  0.0      0     0 ?        S    22:06   0:00 [kcompactd0]
+root          38  0.0  0.0      0     0 ?        SN   22:06   0:00 [ksmd]
+root          39  0.0  0.0      0     0 ?        SN   22:06   0:00 [khugepaged]
+root          40  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-kintegrityd]
+root          41  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-kblockd]
+root          42  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-blkcg_punt_bio]
+root          43  0.0  0.0      0     0 ?        S    22:06   0:00 [irq/9-acpi]
+root          45  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-tpm_dev_wq]
+root          46  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-ata_sff]
+root          47  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-md]
+root          48  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-md_bitmap]
+root          49  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-edac-poller]
+root          50  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-devfreq_wq]
+root          51  0.0  0.0      0     0 ?        S    22:06   0:00 [watchdogd]
+root          52  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/0:1H-kblockd]
+root          53  0.2  0.0      0     0 ?        S    22:06   0:05 [kswapd0]
+root          54  0.0  0.0      0     0 ?        S    22:06   0:00 [ecryptfs-kthread]
+root          55  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-kthrotld]
+root          56  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-acpi_thermal_pm]
+root          57  0.0  0.0      0     0 ?        S    22:06   0:00 [scsi_eh_0]
+root          58  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-scsi_tmf_0]
+root          59  0.0  0.0      0     0 ?        S    22:06   0:00 [scsi_eh_1]
+root          60  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-scsi_tmf_1]
+root          61  0.1  0.0      0     0 ?        I    22:06   0:04 [kworker/u8:3-events_power_efficient]
+root          62  0.2  0.0      0     0 ?        I    22:06   0:05 [kworker/u8:4-events_unbound]
+root          64  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-mld]
+root          65  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-ipv6_addrconf]
+root          66  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/1:1H-kblockd]
+root          73  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-kstrp]
+root          75  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/u9:0-ttm]
+root          88  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-charger_manager]
+root         136  0.0  0.0      0     0 ?        S    22:06   0:00 [scsi_eh_2]
+root         137  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-scsi_tmf_2]
+root         151  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/1:2H-kblockd]
+root         193  0.0  0.0      0     0 ?        S    22:06   0:00 [jbd2/sda2-8]
+root         194  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-ext4-rsv-conversion]
+root         242  0.0  0.2  67484 11864 ?        S<s  22:06   0:00 /usr/lib/systemd/systemd-journald
+root         320  0.0  0.0  30472  3160 ?        Ss   22:06   0:00 /usr/lib/systemd/systemd-udevd
+root         392  0.0  0.0      0     0 ?        S    22:06   0:00 [psimon]
+systemd+     406  0.0  0.1  17556  4704 ?        Ss   22:06   0:00 /usr/lib/systemd/systemd-oomd
+systemd+     413  0.0  0.1  21580  5700 ?        Ss   22:06   0:00 /usr/lib/systemd/systemd-resolved
+root         552  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-cryptd]
+avahi        565  0.0  0.0   8664  3484 ?        Ss   22:06   0:00 avahi-daemon: running [yushko-VirtualBox.local]
+message+     566  0.0  0.1  12156  5668 ?        Ss   22:06   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         568  0.0  0.0      0     0 ?        S    22:06   0:00 [irq/18-vmwgfx]
+root         570  0.0  0.0      0     0 ?        I<   22:06   0:00 [kworker/R-ttm]
+gnome-r+     579  0.0  0.1 512804  7432 ?        Ssl  22:06   0:00 /usr/libexec/gnome-remote-desktop-daemon --system
+polkitd      601  0.0  0.2 384644  8144 ?        Ssl  22:06   0:00 /usr/lib/polkit-1/polkitd --no-debug
+root         609  0.0  0.1 322200  6220 ?        Ssl  22:06   0:00 /usr/libexec/power-profiles-daemon
+root         646  0.0  0.1 321960  6732 ?        Ssl  22:06   0:00 /usr/libexec/accounts-daemon
+root         652  0.0  0.0  18092  2532 ?        Ss   22:06   0:00 /usr/sbin/cron -f -P
+root         660  0.0  0.1 318548  5820 ?        Ssl  22:06   0:00 /usr/libexec/switcheroo-control
+root         679  0.0  0.1  18252  5196 ?        Ss   22:06   0:00 /usr/lib/systemd/systemd-logind
+root         689  0.0  0.1 469348  7420 ?        Ssl  22:06   0:00 /usr/libexec/udisks2/udisksd
+syslog       721  0.0  0.0 222564  3940 ?        Ssl  22:06   0:00 /usr/sbin/rsyslogd -n -iNONE
+avahi        767  0.0  0.0   8476   920 ?        S    22:06   0:00 avahi-daemon: chroot helper
+root         808  0.0  0.2 345004  9784 ?        Ssl  22:06   0:00 /usr/sbin/NetworkManager --no-daemon
+root         812  0.0  0.0  17380  3488 ?        Ss   22:06   0:00 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root         885  0.0  0.1 392104  5896 ?        Ssl  22:06   0:00 /usr/sbin/ModemManager
+root         908  0.0  0.0 369956  2988 ?        Sl   22:06   0:00 /usr/sbin/VBoxService
+root        1111  0.0  0.1  46892  5740 ?        Ss   22:06   0:00 /usr/sbin/cupsd -l
+root        1114  0.0  0.1 120908  5356 ?        Ssl  22:06   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        1133  0.0  0.1 323492  7184 ?        Ssl  22:06   0:00 /usr/sbin/gdm3
+cups-br+    1142  0.0  0.1 268344  7304 ?        Ssl  22:06   0:00 /usr/sbin/cups-browsed
+kernoops    1148  0.0  0.0  12744  1964 ?        Ss   22:06   0:00 /usr/sbin/kerneloops --test
+kernoops    1151  0.0  0.0  12744  1812 ?        Ss   22:06   0:00 /usr/sbin/kerneloops
+rtkit       1192  0.0  0.0  22940  3132 ?        SNsl 22:06   0:00 /usr/libexec/rtkit-daemon
+colord      1286  0.0  0.1 328696  6676 ?        Ssl  22:06   0:00 /usr/libexec/colord
+root        1322  0.0  0.1 325208  6704 ?        Ssl  22:06   0:00 /usr/libexec/upowerd
+root        1681  0.0  0.1 398716  7760 ?        Sl   22:07   0:00 gdm-session-worker [pam/gdm-password]
+yushko      1691  0.0  0.2  21128  8132 ?        Ss   22:08   0:00 /usr/lib/systemd/systemd --user
+yushko      1695  0.0  0.0  21456  1620 ?        S    22:08   0:00 (sd-pam)
+yushko      1704  0.0  0.2 124064 10180 ?        S<sl 22:08   0:00 /usr/bin/pipewire
+yushko      1705  0.0  0.1 106404  4040 ?        Ssl  22:08   0:00 /usr/bin/pipewire -c filter-chain.conf
+yushko      1715  0.0  0.2 415580  9924 ?        S<sl 22:08   0:00 /usr/bin/wireplumber
+yushko      1716  0.0  0.4 124992 16468 ?        S<Lsl 22:08   0:00 /usr/bin/pipewire-pulse
+yushko      1720  0.0  0.1 325176  7276 ?        SLsl 22:08   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+yushko      1724  0.0  0.1  11756  4944 ?        Ss   22:08   0:01 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+yushko      1737  0.0  0.1 693724  6480 ?        Ssl  22:08   0:00 /usr/libexec/xdg-document-portal
+yushko      1758  0.0  0.1 317976  5448 ?        Ssl  22:08   0:00 /usr/libexec/xdg-permission-store
+yushko      1769  0.0  0.1 244336  5652 tty2     Ssl+ 22:08   0:00 /usr/libexec/gdm-wayland-session env GNOME_SHELL_SESSION_MODE=ubuntu /usr/bin/gnome-session --session=ubuntu
+yushko      1776  0.0  0.1 306876  7672 tty2     Sl+  22:08   0:00 /usr/libexec/gnome-session-binary --session=ubuntu
+root        1779  0.0  0.0   2704  1936 ?        Ss   22:08   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+yushko      1854  0.0  0.1 162652  5336 ?        Ssl  22:08   0:00 /usr/libexec/gcr-ssh-agent --base-dir /run/user/1000/gcr
+yushko      1855  0.0  0.1 100216  4976 ?        Ssl  22:08   0:00 /usr/libexec/gnome-session-ctl --monitor
+yushko      1870  0.0  0.1 322960  6632 ?        Ssl  22:08   0:00 /usr/libexec/gvfsd
+yushko      1877  0.0  0.1 543144  5776 ?        Sl   22:08   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+yushko      1884  0.0  0.2 602864  8868 ?        Ssl  22:08   0:00 /usr/libexec/gnome-session-binary --systemd-service --session=ubuntu
+yushko      1924  0.0  0.1 382940  6604 ?        Sl   22:08   0:00 /usr/libexec/at-spi-bus-launcher --launch-immediately
+yushko      1925  9.5  7.0 4125988 283080 ?      Ssl  22:08   3:54 /usr/bin/gnome-shell
+yushko      1938  0.0  0.0   9476  3884 ?        S    22:08   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus
+yushko      1988  0.0  0.1 236068  6220 ?        Sl   22:08   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+yushko      2009  0.0  0.1 654908  6472 ?        Sl   22:08   0:00 /usr/libexec/gnome-shell-calendar-server
+yushko      2017  0.0  0.2 769308  8548 ?        Ssl  22:08   0:00 /usr/libexec/evolution-source-registry
+yushko      2026  0.0  0.3 2598696 15400 ?       Sl   22:08   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.Shell.Notifications
+yushko      2031  0.0  0.1 397508  7240 ?        Ssl  22:08   0:01 /usr/bin/ibus-daemon --panel disable
+yushko      2032  0.0  0.1 392188  5720 ?        Ssl  22:08   0:00 /usr/libexec/gsd-a11y-settings
+yushko      2036  0.0  0.2 421572  9092 ?        Ssl  22:08   0:00 /usr/libexec/gsd-color
+yushko      2039  0.0  0.1 440336  6808 ?        Ssl  22:08   0:00 /usr/libexec/gsd-datetime
+yushko      2045  0.0  0.1 467508  6296 ?        Ssl  22:08   0:00 /usr/libexec/gsd-housekeeping
+yushko      2047  0.0  0.2 494160  8840 ?        Ssl  22:08   0:00 /usr/libexec/gsd-keyboard
+yushko      2048  0.0  0.2 750144 10724 ?        Ssl  22:08   0:00 /usr/libexec/gsd-media-keys
+yushko      2055  0.0  0.2 605932 10188 ?        Ssl  22:08   0:00 /usr/libexec/gsd-power
+yushko      2059  0.0  0.1 332296  7088 ?        Ssl  22:08   0:00 /usr/libexec/gsd-print-notifications
+yushko      2061  0.0  0.1 539752  5684 ?        Ssl  22:08   0:00 /usr/libexec/gsd-rfkill
+yushko      2062  0.0  0.1 318228  5656 ?        Ssl  22:08   0:00 /usr/libexec/gsd-screensaver-proxy
+yushko      2063  0.0  0.1 551856  6692 ?        Ssl  22:08   0:00 /usr/libexec/gsd-sharing
+yushko      2064  0.0  0.1 468220  5992 ?        Ssl  22:08   0:00 /usr/libexec/gsd-smartcard
+yushko      2066  0.0  0.1 402304  6940 ?        Ssl  22:08   0:00 /usr/libexec/gsd-sound
+yushko      2068  0.0  0.2 495136  8708 ?        Ssl  22:08   0:00 /usr/libexec/gsd-wacom
+yushko      2072  0.0  0.1 305492  5540 ?        Sl   22:08   0:00 /usr/libexec/gsd-disk-utility-notify
+yushko      2077  0.0  0.2 1074012 11952 ?       Sl   22:08   0:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
+yushko      2156  0.0  0.2 555304  8564 ?        Sl   22:08   0:00 /usr/libexec/goa-daemon
+yushko      2193  0.0  0.1 397984  7264 ?        Ssl  22:08   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+yushko      2194  0.0  0.1 245316  5740 ?        Sl   22:08   0:00 /usr/libexec/ibus-memconf
+yushko      2195  0.1  0.2 430164 10260 ?        Sl   22:08   0:02 /usr/libexec/ibus-extension-gtk3
+yushko      2198  0.0  0.1 319096  5716 ?        Sl   22:08   0:00 /usr/libexec/ibus-portal
+yushko      2240  0.0  0.1 424872  7812 ?        Sl   22:08   0:00 /usr/libexec/gsd-printer
+yushko      2246  0.0  0.1 899400  8000 ?        Ssl  22:08   0:00 /usr/libexec/evolution-calendar-factory
+yushko      2260  0.0  0.1 397796  6384 ?        Sl   22:08   0:00 /usr/libexec/goa-identity-service
+yushko      2271  0.0  0.1 398044  6044 ?        Ssl  22:08   0:00 /usr/libexec/gvfs-afc-volume-monitor
+yushko      2286  0.0  0.1 319428  5592 ?        Ssl  22:08   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+yushko      2291  0.0  0.1 760384  7524 ?        Ssl  22:08   0:00 /usr/libexec/evolution-addressbook-factory
+yushko      2296  0.0  0.1 318460  5528 ?        Ssl  22:08   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+yushko      2304  0.0  0.1 318440  5536 ?        Ssl  22:08   0:00 /usr/libexec/gvfs-goa-volume-monitor
+yushko      2330  0.0  0.1 245440  6112 ?        Sl   22:08   0:00 /usr/libexec/ibus-engine-simple
+yushko      2336  0.0  0.1 230240  5276 ?        Ssl  22:08   0:00 /usr/libexec/dconf-service
+yushko      2372  0.0  0.1 544536  7352 ?        Sl   22:08   0:00 /usr/libexec/gvfsd-trash --spawner :1.18 /org/gtk/gvfs/exec_spaw/0
+yushko      2404  0.0  0.2 743232 11532 ?        SNsl 22:08   0:00 /usr/libexec/tracker-miner-fs-3
+yushko      2421  0.0  0.0  39128   992 ?        Ss   22:08   0:00 /snap/snapd-desktop-integration/253/usr/bin/snapd-desktop-integration
+yushko      2436  0.0  0.3 2601672 13340 ?       Sl   22:08   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.ScreenSaver
+root        2462  0.0  0.0      0     0 ?        I<   22:08   0:00 [kworker/u9:2-ttm]
+yushko      2529  0.0  0.1 429616  4588 ?        Sl   22:08   0:00 /snap/snapd-desktop-integration/253/usr/bin/snapd-desktop-integration
+yushko      2550  0.0  0.2 710284  9224 ?        Ssl  22:08   0:00 /usr/libexec/xdg-desktop-portal
+yushko      2556  0.0  0.3 733572 12116 ?        Ssl  22:08   0:00 /usr/libexec/xdg-desktop-portal-gnome
+yushko      2563  0.0  0.1 244972  5596 ?        Ssl  22:08   0:00 /usr/libexec/gvfsd-metadata
+yushko      2569  0.0  0.2 426416 11552 ?        Ssl  22:08   0:00 /usr/libexec/xdg-desktop-portal-gtk
+yushko      2669  0.0  0.1 396900  6488 ?        Sl   22:08   0:00 /usr/libexec/gvfsd-recent --spawner :1.18 /org/gtk/gvfs/exec_spaw/1
+yushko      2678  4.8 11.4 12068604 457804 ?     Sl   22:08   1:56 /snap/firefox/5947/usr/lib/firefox/firefox
+yushko      2799  0.0  0.4 218120 17868 ?        Sl   22:08   0:00 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -parentBuildID 20250325023649 -prefsHandle 0 -prefsLen 32826 -prefMapHandle 1 -prefMapSize 264083 -sandboxReporter 2 -chrootClient 3 -ipcHandle 4 -initialChannelId {8a3bf972-2f5a-4ac0-80a6-c1a4e297b515} -parentPid 2678 -crashReporter 5 -appDir /snap/firefox/5947/usr/lib/firefox/browser 1 socket
+yushko      2824  0.0  1.9 2478384 76652 ?       Sl   22:08   0:02 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 32967 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {8e5e7738-6237-497e-ab1a-2a2f760c8c6f} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 2 tab
+yushko      2830  0.3  1.0 403068 40352 ?        Sl   22:08   0:09 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -parentBuildID 20250325023649 -prefsHandle 0 -prefsLen 32967 -prefMapHandle 1 -prefMapSize 264083 -sandboxReporter 2 -chrootClient 3 -ipcHandle 4 -initialChannelId {ab79aa43-5ef4-4480-b266-d200ef4d3abe} -parentPid 2678 -crashReporter 5 -appDir /snap/firefox/5947/usr/lib/firefox/browser 3 rdd
+yushko      2872  0.0  0.1 1762436 6732 ?        Sl   22:08   0:00 /usr/bin/snap userd
+yushko      3167  0.0  1.0 2441320 41456 ?       Sl   22:08   0:01 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 41271 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {eb008a48-3d5a-442b-87c6-9ed4a1f20627} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 4 tab
+yushko      3480  0.0  0.6 357200 25988 ?        Sl   22:08   0:01 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -parentBuildID 20250325023649 -sandboxingKind 0 -prefsHandle 0 -prefsLen 41366 -prefMapHandle 1 -prefMapSize 264083 -sandboxReporter 2 -chrootClient 3 -ipcHandle 4 -initialChannelId {a5d07d96-b769-4019-849f-7d8a941a5fb9} -parentPid 2678 -crashReporter 5 -appDir /snap/firefox/5947/usr/lib/firefox/browser 5 utility
+yushko      3492  0.1  1.2 2484428 50172 ?       Sl   22:08   0:04 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 37801 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {694099ba-ccc8-472f-9769-869153f46eb0} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 6 tab
+yushko      3522  3.5  6.2 28081172 251036 ?     Sl   22:08   1:26 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 37801 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {0ec3dc57-d451-4b97-b6e8-de2cf0f0b493} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 8 tab
+yushko      3558  0.0  1.6 2548696 67084 ?       Sl   22:08   0:02 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 37987 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {6b593351-9ebd-4788-ad61-0a38cfc1ef7d} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 9 tab
+yushko      3612  1.2  5.3 2708228 214752 ?      Sl   22:08   0:30 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 37987 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {fba24cdf-bc69-4905-a486-0b251b5c64e7} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 10 tab
+yushko      3729  0.0  0.3 574648 14840 ?        Sl   22:09   0:00 /usr/bin/update-notifier
+yushko      3907 16.4 46.7 6809828 1873376 ?     SLl  22:09   6:26 /snap/pycharm-community/465/bin/pycharm
+yushko      3947  1.0  0.8 262660 35940 ?        S    22:09   0:24 /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.SZMZ42 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients
+yushko      3954  0.0  0.3 632584 12452 ?        Ssl  22:09   0:00 /usr/libexec/gsd-xsettings
+yushko      3977  0.0  0.2 275776 11452 ?        Sl   22:09   0:00 /usr/libexec/ibus-x11
+yushko      3983  0.0  0.5 1278720 23720 ?       Sl   22:09   0:01 /usr/libexec/mutter-x11-frames
+yushko      4040  0.0  0.0   3844  1924 ?        S    22:09   0:00 /snap/pycharm-community/465/bin/fsnotifier
+yushko      4132  0.0  0.1 486372  7672 ?        S    22:10   0:00 /snap/pycharm-community/465/jbr/lib/jcef_helper --type=zygote --no-zygote-sandbox --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/snap/pycharm-community/465/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/465/jbr/lib --lang=en-US --user-data-dir=/home/yushko/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --log-file=/home/yushko/jcef_3907.log
+yushko      4134  0.0  0.1 486464  7604 ?        S    22:10   0:00 /snap/pycharm-community/465/jbr/lib/jcef_helper --type=zygote --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/snap/pycharm-community/465/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/465/jbr/lib --lang=en-US --user-data-dir=/home/yushko/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --log-file=/home/yushko/jcef_3907.log
+yushko      4136  0.0  0.0 486464   988 ?        S    22:10   0:00 /snap/pycharm-community/465/jbr/lib/jcef_helper --type=zygote --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/snap/pycharm-community/465/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/465/jbr/lib --lang=en-US --user-data-dir=/home/yushko/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --log-file=/home/yushko/jcef_3907.log
+yushko      4148  0.0  0.0  20184  3656 pts/0    Ss   22:10   0:00 /bin/bash --rcfile /snap/pycharm-community/465/plugins/terminal/shell-integrations/bash/bash-integration.bash -i
+yushko      4162  0.0  0.1 1171800 6652 ?        Sl   22:10   0:00 /snap/pycharm-community/465/jbr/lib/jcef_helper --type=gpu-process --locales-dir-path=/snap/pycharm-community/465/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/465/jbr/lib --lang=en-US --user-data-dir=/home/yushko/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --gpu-preferences=WAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAABgAAAAAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --disable-in-process-stack-traces --log-file=/home/yushko/jcef_3907.log --shared-files --field-trial-handle=0,i,2702174412829066051,15709564191725088231,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+yushko      4192  0.0  0.2 929276  8424 ?        Sl   22:10   0:00 /snap/pycharm-community/465/jbr/lib/jcef_helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --locales-dir-path=/snap/pycharm-community/465/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/465/jbr/lib --lang=en-US --user-data-dir=/home/yushko/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --disable-in-process-stack-traces --log-file=/home/yushko/jcef_3907.log --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,2702174412829066051,15709564191725088231,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+root        4975  0.0  0.0      0     0 ?        I    22:15   0:00 [kworker/0:0-events]
+root        5250  0.0  0.2 589060  9512 ?        Ssl  22:17   0:00 /usr/libexec/fwupd/fwupd
+root        5330  0.0  0.4 1918216 17888 ?       Ssl  22:17   0:01 /usr/lib/snapd/snapd
+root        5722  0.0  0.0      0     0 ?        S    22:17   0:00 [psimon]
+root        5913  0.0  0.0      0     0 ?        I    22:20   0:00 [kworker/1:1-events]
+root        6064  0.3  0.0      0     0 ?        I    22:22   0:05 [kworker/u8:0-events_power_efficient]
+root        7191  0.0  0.0      0     0 ?        I    22:37   0:00 [kworker/0:1-events]
+yushko      7326  0.1  0.2 128560  9352 ?        Ssl  22:37   0:00 /usr/bin/speech-dispatcher -s -t 0
+yushko      7338  0.0  0.0      0     0 ?        Z    22:37   0:00 [sd_espeak-ng-mb] <defunct>
+yushko      7342  0.0  0.2 116044 10016 ?        Sl   22:37   0:00 /usr/lib/speech-dispatcher-modules/sd_espeak-ng /etc/speech-dispatcher/modules/espeak-ng.conf
+yushko      7362  0.0  0.1 162692  6196 ?        Sl   22:37   0:00 /usr/lib/speech-dispatcher-modules/sd_dummy /etc/speech-dispatcher/modules/dummy.conf
+yushko      7365  0.0  0.0   5668  2568 ?        S    22:37   0:00 /usr/lib/speech-dispatcher-modules/sd_openjtalk /etc/speech-dispatcher/modules/openjtalk.conf
+yushko      7421  0.0  2.0 2420644 83720 ?       Sl   22:37   0:00 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 38137 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {78a27b46-e48d-4327-93a7-76ce081da138} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 37 tab
+yushko      7545  0.0  1.8 2408220 73892 ?       Sl   22:39   0:00 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 38136 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {5d71f475-2773-45e1-8a84-9080da7ed882} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 38 tab
+root        7600  0.0  0.0      0     0 ?        I    22:40   0:00 [kworker/1:3-cgroup_destroy]
+yushko      7781  0.0  1.8 2408240 73916 ?       Sl   22:44   0:00 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 38136 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {de4d34b2-7e95-4671-84a4-48c40860f160} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 39 tab
+yushko      7882  0.1  1.6 2819044 64584 ?       Sl   22:45   0:00 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+root        7963  0.0  0.0      0     0 ?        I    22:45   0:00 [kworker/1:0-events]
+root        8057  0.0  0.0      0     0 ?        I    22:46   0:00 [kworker/u8:1]
+yushko      8170  0.3  1.8 2408240 74412 ?       Sl   22:48   0:00 /snap/firefox/5947/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0 -prefsLen 38136 -prefMapHandle 1 -prefMapSize 264083 -jsInitHandle 2 -jsInitLen 247588 -parentBuildID 20250325023649 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {402401e5-2717-4f6e-8b39-24329b1965ab} -parentPid 2678 -crashReporter 6 -greomni /snap/firefox/5947/usr/lib/firefox/omni.ja -appomni /snap/firefox/5947/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/5947/usr/lib/firefox/browser 40 tab
+yushko      8216  100  0.1  22420  4736 pts/0    R+   22:49   0:00 ps aux
