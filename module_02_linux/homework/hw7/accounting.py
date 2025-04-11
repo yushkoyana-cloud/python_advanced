@@ -8,8 +8,12 @@ app = Flask(__name__)
 finance_data: Dict[int, Dict[Union[int, str], int]] = {}
 
 
-@app.route('/add/<date>/<int:number>', methods=['POST'])
-def add_expense(date: str, number: int) -> str:
+class Response:
+    pass
+
+
+@app.route('/add/<date>/<int:number>', methods=['GET'])
+def add_expense(date: str, number: int) -> tuple[Response, int]:
     """
     Добавляет информацию о трате за указанный день.
 
@@ -43,7 +47,7 @@ def add_expense(date: str, number: int) -> str:
 
 
 @app.route('/calculate/<int:year>', methods=['GET'])
-def calculate_year(year: int) -> Dict[str, int]:
+def calculate_year(year: int) -> tuple[Response, int]:
     """
     Возвращает суммарные траты за указанный год.
 
@@ -61,7 +65,7 @@ def calculate_year(year: int) -> Dict[str, int]:
 
 
 @app.route('/calculate/<int:year>/<int:month>', methods=['GET'])
-def calculate_month(year: int, month: int) -> Dict[str, int]:
+def calculate_month(year: int, month: int) -> tuple[Response, int]:
     """
     Возвращает суммарные траты за указанные год и месяц.
 

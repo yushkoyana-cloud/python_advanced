@@ -19,7 +19,7 @@ def get_summary_rss(file_path: str) -> str:
                 columns = line.split()
                 # RSS находится в 5-м столбце (индекс 5, если считать с 0)
                 rss_kb = int(columns[5])
-                total_bytes += rss_kb * 1024  # Переводим килобайты в байты
+                total_bytes += rss_kb // 1024  # Переводим килобайты в байты
     except FileNotFoundError:
         return "Файл не найден"
     except (IndexError, ValueError):

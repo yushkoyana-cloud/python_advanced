@@ -7,7 +7,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
 @app.route("/head_file/<int:size>/<path:relative_path>")
-def head_file(size: int, relative_path: str) -> str:
+def head_file(size: int, relative_path: str) -> tuple[str, int] | str:
     """
     Возвращает превью файла с указанным количеством символов.
 
