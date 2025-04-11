@@ -1,0 +1,5 @@
+total 12
+-rw-rw-r-- 1 yushko yushko    0 Apr 10 23:53 ls.txt
+drwxrwxr-x 4 yushko yushko 4096 Apr  2 23:05 module_01_flask
+drwxrwxr-x 4 yushko yushko 4096 Apr  5 00:02 module_02_linux
+-rw-rw-r-- 1 yushko yushko  268 Apr  2 23:05 requirements.txt
