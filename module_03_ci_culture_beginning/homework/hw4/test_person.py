@@ -27,6 +27,6 @@ class TestPerson(unittest.TestCase):
 
     def test_is_homeless(self):
         self.assertFalse(self.person.is_homeless())
-        homeless_person = Person(name="Homeless", year_of_birth=2000)
-        self.assertTrue(homeless_person.is_homeless())
+        self.person = Person(name = "Jasd", year_of_birth = 1990)
+        self.assertTrue(self.person.is_homeless())
 

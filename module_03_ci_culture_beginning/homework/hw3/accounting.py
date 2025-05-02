@@ -24,6 +24,7 @@ def add_expense(date: str, number: int) -> tuple[Response, int]:
     Returns:
         str: Сообщение о результате операции.
     """
+
     try:
         year = int(date[:4])
         month = int(date[4:6])
@@ -40,8 +41,8 @@ def add_expense(date: str, number: int) -> tuple[Response, int]:
         # Обновляем общую сумму за год
         finance_data[year]['total'] = finance_data[year].get('total', 0) + number
 
-        return jsonify({"message": f"Трата {number} руб. успешно добавлена за {day}.{month}.{year}"}), 200
-
+        # return jsonify({"message": f"Трата {number} руб. успешно добавлена за {day}.{month}.{year}"}), 200
+        return jsonify({"message": f"Трата успешно добавлена"}), 200
     except (ValueError, IndexError):
         return jsonify({"error": "Неверный формат даты. Используйте YYYYMMDD"}), 400
 
