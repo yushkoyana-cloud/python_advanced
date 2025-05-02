@@ -80,6 +80,7 @@ def calculate_month(year: int, month: int) -> tuple[Response, int]:
     if year not in finance_data:
         return jsonify({"error": "Данные за указанный год отсутствуют"}), 404
 
+
     if month not in finance_data[year] or month == 'total':
         return jsonify({"error": "Данные за указанный месяц отсутствуют"}), 404
 

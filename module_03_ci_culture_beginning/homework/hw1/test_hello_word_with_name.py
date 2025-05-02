@@ -3,8 +3,6 @@ import unittest
 from datetime import timedelta
 from freezegun import freeze_time
 
-
-
 from module_03_ci_culture_beginning.homework.hw1.hello_word_with_day import app, GREETINGS
 
 
@@ -21,10 +19,11 @@ class TestMaxNumberApp(unittest.TestCase):
         self.base_url: str = "/hello-world/"
 
 
-
     @staticmethod
-    def now_with_offset(offset: int, now: datetime = datetime.now()) -> datetime:
-        return  now + timedelta(days=offset)
+
+    def now_with_offset(offset: int, now: datetime.datetime) -> datetime:
+        return now + timedelta(days=offset)
+
 
     def test_can_get_correct_username_with_weekdate(self):
         username: str = "username"
@@ -32,14 +31,15 @@ class TestMaxNumberApp(unittest.TestCase):
         response_text: str = response.data.decode()
         self.assertIn(username, response_text)
 
+
     def test_can_get_correct_weekdate(self):
         username: str = "username"
-        for i in range(0,7):
-            data: datetime = self.now_with_offset(i)
+        for i in range(0, 7):
+            date: datetime = self.now_with_offset(i, datetime.datetime.now())
             weekday: int = date.weekday()
-            with self.subTest(i=1), freeze_time(date):
+            with self.subTest(i=i), freeze_time(date):
                 response = self.app.get(self.base_url + username)
-                response_text: str = response.date.decode()
+                response_text: str = response.data.decode()
                 self.assertIn(GREETINGS[weekday], response_text)
 
 
