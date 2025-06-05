@@ -7,7 +7,7 @@ from wtforms.validators import InputRequired
 app = Flask(__name__)
 
 
-def easy_number_length(form: FlaskForm, field: Field, message='Значение не в диапазоне 10 знаков.'):
+def easy_number_length(field: Field, message='Значение не в диапазоне 10 знаков.'):
     '''Проверяет не только длину, но и на "только цифры".'''
     data = field.data
     if not (str(data).isdigit() and len(str(data)) == 10):
