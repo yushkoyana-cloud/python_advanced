@@ -1,0 +1,62 @@
+22:26:02 - INFO - Вы пытаетесь аутентифицироваться в Skillbox
+22:26:02 - INFO - У вас есть 3 попыток
+22:26:24 - ERROR - Вы ввели некорректный символ.
+Traceback (most recent call last):
+  File "/home/yushko/PycharmProjects/python_advanced/module_06_debugging_begin/homework/hw1_2/authentication.py", line 139, in input_and_check_password
+    hasher.update(password.encode("latin-1"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 4-5: ordinal not in range(256)
+22:26:24 - INFO - Осталось попыток: 2
+22:27:04 - ERROR - Вы ввели некорректный символ.
+Traceback (most recent call last):
+  File "/home/yushko/PycharmProjects/python_advanced/module_06_debugging_begin/homework/hw1_2/authentication.py", line 139, in input_and_check_password
+    hasher.update(password.encode("latin-1"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-3: ordinal not in range(256)
+22:27:04 - INFO - Осталось попыток: 1
+22:27:12 - INFO - Пароль неверный.
+22:27:12 - INFO - Осталось попыток: 0
+22:27:12 - ERROR - Пользователь трижды ввёл неправильный пароль!
+22:27:21 - INFO - Вы пытаетесь аутентифицироваться в Skillbox
+22:27:21 - INFO - У вас есть 3 попыток
+22:28:24 - INFO - Пароль неверный.
+22:28:24 - INFO - Осталось попыток: 2
+22:45:48 - INFO - Вы пытаетесь аутентифицироваться в Skillbox
+22:45:48 - INFO - У вас есть 3 попыток
+22:46:54 - INFO - Вы пытаетесь аутентифицироваться в Skillbox
+22:46:54 - INFO - У вас есть 3 попыток
+11:52:41 - Вы пытаетесь аутентифицироваться в Skillbox
+11:52:41 - У вас есть 3 попыток
+11:52:43 - Вы пытаетесь аутентифицироваться в Skillbox
+11:52:43 - У вас есть 3 попыток
+11:52:53 - Вы ввели слишком слабый пароль
+11:52:57 - Вы ввели слишком слабый пароль
+11:52:59 - Вы ввели пустой пароль.
+11:52:59 - Пользователь трижды ввёл не правильный пароль!
+12:03:42 - Вы пытаетесь аутентифицироваться в Skillbox
+12:03:42 - У вас есть 3 попыток
+12:03:49 - Вы ввели слишком слабый пароль
+12:03:51 - Вы ввели слишком слабый пароль
+12:03:53 - Вы ввели слишком слабый пароль
+12:03:53 - Пользователь трижды ввёл не правильный пароль!
+12:06:53 - Вы пытаетесь аутентифицироваться в Skillbox
+12:06:53 - У вас есть 3 попыток
+12:07:04 - Вы ввели некорректный символ 
+Traceback (most recent call last):
+  File "/home/yushko/PycharmProjects/python_advanced/module_06_debugging_begin/homework/hw1_2/authentication.py", line 52, in input_and_check_password
+    hasher.update(password.encode("latin-1"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-3: ordinal not in range(256)
+12:07:06 - Вы ввели некорректный символ 
+Traceback (most recent call last):
+  File "/home/yushko/PycharmProjects/python_advanced/module_06_debugging_begin/homework/hw1_2/authentication.py", line 52, in input_and_check_password
+    hasher.update(password.encode("latin-1"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-2: ordinal not in range(256)
+12:07:08 - Вы ввели некорректный символ 
+Traceback (most recent call last):
+  File "/home/yushko/PycharmProjects/python_advanced/module_06_debugging_begin/homework/hw1_2/authentication.py", line 52, in input_and_check_password
+    hasher.update(password.encode("latin-1"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-1: ordinal not in range(256)
+12:07:08 - Пользователь трижды ввёл не правильный пароль!
