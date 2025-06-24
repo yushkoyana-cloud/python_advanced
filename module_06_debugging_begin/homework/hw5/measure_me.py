@@ -1,17 +1,9 @@
-"""
-Каждый лог содержит в себе метку времени, а значит, правильно организовав логирование,
-можно отследить, сколько времени выполняется функция.
-
-Программа, которую вы видите, по умолчанию пишет логи в stdout. Внутри неё есть функция measure_me,
-в начале и в конце которой пишется "Enter measure_me" и "Leave measure_me".
-Сконфигурируйте логгер, запустите программу, соберите логи и посчитайте среднее время выполнения функции measure_me.
-"""
 import logging
 import random
+import time
 from typing import List
 
 logger = logging.getLogger(__name__)
-
 
 def get_data_line(sz: int) -> List[int]:
     try:
@@ -20,9 +12,9 @@ def get_data_line(sz: int) -> List[int]:
     finally:
         logger.debug("Leave get_data_line")
 
-
 def measure_me(nums: List[int]) -> List[List[int]]:
     logger.debug("Enter measure_me")
+    start_time = time.time()  # Запоминаем время начала выполнения
     results = []
     nums.sort()
 
@@ -51,16 +43,18 @@ def measure_me(nums: List[int]) -> List[List[int]]:
                     left += 1
                 else:
                     logger.debug(f"Decrement right (left, right) = {left, right}")
-
                     right -= 1
 
+    end_time = time.time()  # Запоминаем время окончания выполнения
+    elapsed_time = end_time - start_time  # Вычисляем время выполнения
+    logger.info(f"Execution time for measure_me: {elapsed_time:.6f} seconds")  # Логируем время выполнения
     logger.debug("Leave measure_me")
 
     return results
 
-
 if __name__ == "__main__":
-    logging.basicConfig(level="DEBUG")
+    logging.basicConfig(level="INFO")
+    total_time = 0
     for it in range(15):
         data_line = get_data_line(10 ** 3)
         measure_me(data_line)

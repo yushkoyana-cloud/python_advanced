@@ -1,20 +1,3 @@
-"""
-Помимо того чтобы логи писать, нужно их ещё и уметь читать,
-иначе мы будем как в известном анекдоте, писателями, а не читателями.
-
-Для вас мы написали простую функцию обхода binary tree по уровням.
-Также в репозитории есть файл с логами, написанными этой программой.
-
-Напишите функцию restore_tree, которая принимает на вход путь до файла с логами
-    и восстанавливать исходное BinaryTree.
-
-Функция должна возвращать корень восстановленного дерева
-
-def restore_tree(path_to_log_file: str) -> BinaryTreeNode:
-    pass
-
-Примечание: гарантируется, что все значения, хранящиеся в бинарном дереве уникальны
-"""
 import itertools
 import logging
 import random
@@ -71,7 +54,36 @@ def get_tree(max_depth: int, level: int = 1) -> Optional[BinaryTreeNode]:
 
 
 def restore_tree(path_to_log_file: str) -> BinaryTreeNode:
-    pass
+    # Словарь для хранения узлов по их значениям
+    nodes = {}
+
+    # Чтение логов из файла
+    with open(path_to_log_file, 'r') as file:
+        for line in file:
+            # Извлечение номера узла из строки лога
+            parts = line.strip().split()
+            if len(parts) > 1:
+                node_value = int(parts[1])
+                # Создание узла и добавление его в словарь
+                if node_value not in nodes:
+                    nodes[node_value] = BinaryTreeNode(node_value)
+
+                # Если есть потомки, добавляем их
+                if len(parts) > 2:
+                    left_value = int(parts[2])
+                    if left_value not in nodes:
+                        nodes[left_value] = BinaryTreeNode(left_value)
+                    nodes[node_value].left = nodes[left_value]
+
+                if len(parts) > 3:
+                    right_value = int(parts[3])
+                    if right_value not in nodes:
+                        nodes[right_value] = BinaryTreeNode(right_value)
+                    nodes[node_value].right = nodes[right_value]
+
+    # Предполагаем, что корень дерева - это первый узел в логах
+    root_value = int(line.strip().split()[1])
+    return nodes[root_value]
 
 
 if __name__ == "__main__":
