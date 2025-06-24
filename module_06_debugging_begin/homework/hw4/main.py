@@ -1,17 +1,19 @@
 LOG_FILE = 'skillbox_json_messages.log'
-
+import typing
+import json
+import collections
 def read_logs():
     with open(LOG_FILE, 'r') as file:
         logs = [json.loads(line) for line in file]
     return logs
 
-def task1() -> Dict[str, int]:
+def task1() -> typing.Dict[str, int]:
     """
     1. Сколько было сообщений каждого уровня за сутки.
     @return: словарь вида {уровень: количество}
     """
     logs = read_logs()
-    level_count = Counter(log['level'] for log in logs)
+    level_count = collections.Counter(log['level'] for log in logs)
     return dict(level_count)
 
 def task2() -> int:
@@ -20,7 +22,7 @@ def task2() -> int:
     @return: час
     """
     logs = read_logs()
-    hour_count = Counter(log['time'][:2] for log in logs)
+    hour_count = collections.Counter(log['time'][:2] for log in logs)
     most_common_hour = hour_count.most_common(1)[0][0]
     return int(most_common_hour)
 
@@ -39,7 +41,8 @@ def task4() -> int:
     @return: количество сообщений
     """
     logs = read_logs()
-    dog_count = sum(1 for log in logs if 'dog' in log['message'])
+    # dog_count = sum(1 for log in logs if 'dog' in log['message'])
+    dog_count = sum(1 for log in logs if any(word.lower() == 'dog' for word in log['message'].split()))
     return dog_count
 
 def task5() -> str:
@@ -49,7 +52,7 @@ def task5() -> str:
     """
     logs = read_logs()
     warning_messages = [log['message'] for log in logs if log['level'] == 'WARNING']
-    words = Counter(word for message in warning_messages for word in message.split())
+    words = typing.Counter(word for message in warning_messages for word in message.split())
     most_common_word = words.most_common(1)
     return most_common_word[0][0] if most_common_word else ''
 
