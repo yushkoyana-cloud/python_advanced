@@ -1,30 +1,22 @@
-"""
-1. Сконфигурируйте логгер программы из темы 4 так, чтобы он:
-
-* писал логи в файл stderr.txt;
-* не писал дату, но писал время в формате HH:MM:SS,
-  где HH — часы, MM — минуты, SS — секунды с ведущими нулями.
-  Например, 16:00:09;
-* выводил логи уровня INFO и выше.
-
-2. К нам пришли сотрудники отдела безопасности и сказали, что, согласно новым стандартам безопасности,
-хорошим паролем считается такой пароль, который не содержит в себе слов английского языка,
-так что нужно доработать программу из предыдущей задачи.
-
-Напишите функцию is_strong_password, которая принимает на вход пароль в виде строки,
-а возвращает булево значение, которое показывает, является ли пароль хорошим по новым стандартам безопасности.
-"""
-
 import getpass
 import hashlib
 import logging
 
 logger = logging.getLogger("password_checker")
 
-
 def is_strong_password(password: str) -> bool:
+    # Список распространённых английских слов для проверки
+    english_words = [
+        "password", "admin", "user", "login", "test",
+        "qwerty", "letmein", "welcome", "abc123", "monkey",
+        "dragon", "football", "master", "hello"
+    ]
+    password_lower = password.lower()
+    # Проверяем наличие любых английских слов в пароле
+    for word in english_words:
+        if word in password_lower:
+            return False
     return True
-
 
 def input_and_check_password() -> bool:
     logger.debug("Начало input_and_check_password")
@@ -33,15 +25,13 @@ def input_and_check_password() -> bool:
     if not password:
         logger.warning("Вы ввели пустой пароль.")
         return False
-    elif is_strong_password(password):
+    elif not is_strong_password(password):
         logger.warning("Вы ввели слишком слабый пароль")
         return False
 
     try:
         hasher = hashlib.md5()
-
         hasher.update(password.encode("latin-1"))
-
         if hasher.hexdigest() == "098f6bcd4621d373cade4e832627b4f6":
             return True
     except ValueError as ex:
@@ -49,9 +39,14 @@ def input_and_check_password() -> bool:
 
     return False
 
-
 if __name__ == "__main__":
-    logging.basicConfig(level=logging.DEBUG)
+    logging.basicConfig(
+        filename='stderr.txt',
+        level=logging.INFO,
+        format='%(asctime)s - %(message)s',
+        datefmt='%H:%M:%S'
+    )
+
     logger.info("Вы пытаетесь аутентифицироваться в Skillbox")
     count_number: int = 3
     logger.info(f"У вас есть {count_number} попыток")
@@ -63,3 +58,4 @@ if __name__ == "__main__":
 
     logger.error("Пользователь трижды ввёл не правильный пароль!")
     exit(1)
+

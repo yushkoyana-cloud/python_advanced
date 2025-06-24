@@ -1,42 +1,29 @@
-"""
-Удобно сохранять логи в определённом формате, чтобы затем их можно было фильтровать и анализировать. 
-Сконфигурируйте логгер так, чтобы он писал логи в файл skillbox_json_messages.log в следующем формате:
-
-{"time": "<время>", "level": "<уровень лога>", "message": "<сообщение>"}
-
-Но есть проблема: если в message передать двойную кавычку, то лог перестанет быть валидной JSON-строкой:
-
-{"time": "21:54:15", "level": "INFO", "message": "“"}
-
-Чтобы этого избежать, потребуется LoggerAdapter. Это класс из модуля logging,
-который позволяет модифицировать логи перед тем, как они выводятся.
-У него есть единственный метод — process, который изменяет сообщение или именованные аргументы, переданные на вход.
-
-class JsonAdapter(logging.LoggerAdapter):
-  def process(self, msg, kwargs):
-    # меняем msg
-    return msg, kwargs
-
-Использовать можно так:
-
-logger = JsonAdapter(logging.getLogger(__name__))
-logger.info('Сообщение')
-
-Вам нужно дописать метод process так, чтобы в логах была всегда JSON-валидная строка.
-"""
-
 import logging
+import json
 
 
 class JsonAdapter(logging.LoggerAdapter):
     def process(self, msg, kwargs):
-        new_message = msg
+        # Сериализуем сообщение в JSON-валидный формат
+        new_message = json.dumps({"message": msg})
         return new_message, kwargs
 
 
 if __name__ == '__main__':
-    logger = JsonAdapter(logging.getLogger(__name__))
-    logger.setLevel(logging.DEBUG)
+    # Создаем базовый логгер
+    base_logger = logging.getLogger(__name__)
+    base_logger.setLevel(logging.DEBUG)
+
+    # Настройка обработчика для записи логов в файл
+    handler = logging.FileHandler('skillbox_json_messages.log')
+    formatter = logging.Formatter('{"time": "%(asctime)s", "level": "%(levelname)s", "message": %(message)s}',
+                                  datefmt='%H:%M:%S')
+    handler.setFormatter(formatter)
+    base_logger.addHandler(handler)
+
+    # Создаем адаптер для логгера
+    logger = JsonAdapter(base_logger)
+
     logger.info('Сообщение')
     logger.error('Кавычка)"')
     logger.debug("Еще одно сообщение")
