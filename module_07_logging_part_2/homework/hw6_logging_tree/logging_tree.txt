@@ -1,0 +1,16 @@
+<--""
+   Level DEBUG
+   Handler Stream <_io.TextIOWrapper name='<stderr>' mode='w' encoding='utf-8'>
+     Formatter fmt='%(levelname)s:%(name)s:%(message)s' datefmt=None
+   |
+   o<--"logger1"
+   |   Level NOTSET so inherits level DEBUG
+   |   |
+   |   o<--"logger1.sublogger1"
+   |   |   Level NOTSET so inherits level DEBUG
+   |   |
+   |   o<--"logger1.sublogger2"
+   |       Level NOTSET so inherits level DEBUG
+   |
+   o<--"logger2"
+       Level NOTSET so inherits level DEBUG
