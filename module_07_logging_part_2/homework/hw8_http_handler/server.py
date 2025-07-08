@@ -1,26 +1,15 @@
-import json
-from flask import Flask, request
+import logging
+from http_handler import HTTPHandler
 
+def main():
+    logger = logging.getLogger(__name__)
+    http_handler = HTTPHandler('127.0.0.1:3000', '/log')
+    logger.addHandler(http_handler)
+    logger.setLevel(logging.INFO)
 
-app = Flask(__name__)
+    # Пример отправки логов
+    logger.info("Лог от клиента: первое сообщение.")
+    logger.info("Лог от клиента: второе сообщение.")
 
-
-@app.route('/log', methods=['POST'])
-def log():
-    """
-    Записываем полученные логи которые пришли к нам на сервер
-    return: текстовое сообщение об успешной записи, статус код успешной работы
-
-    """
-    ...
-
-
-@app.route('/logs', methods=['GET'])
-def logs():
-    """
-    Рендерим список полученных логов
-    return: список логов обернутый в тег HTML <pre></pre>
-    """
-    ...
-
-# TODO запустить сервер
+if __name__ == '__main__':
+    main()
