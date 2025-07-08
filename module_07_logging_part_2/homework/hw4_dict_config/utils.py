@@ -1,24 +1,25 @@
 import logging
 import logging.config
 
-dict_config = {
+# Конфигурация логирования
+LOG_CONFIG = {
     'version': 1,
     'disable_existing_loggers': False,
     'formatters': {
-        'simple': {
+        'detailed': {
             'format': '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
         },
     },
     'handlers': {
         'console': {
             'class': 'logging.StreamHandler',
-            'formatter': 'simple',
+            'formatter': 'detailed',
             'level': 'DEBUG',
         },
         'file': {
             'class': 'logging.FileHandler',
             'filename': 'app.log',
-            'formatter': 'simple',
+            'formatter': 'detailed',
             'level': 'INFO',
         },
     },
@@ -30,3 +31,8 @@ dict_config = {
         },
     },
 }
+
+def setup_logging():
+    """Настройка логирования приложения"""
+    logging.config.dictConfig(LOG_CONFIG)
+
