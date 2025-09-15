@@ -4,8 +4,17 @@ Number = Union[int, float, complex]
 
 
 def find_insert_position(array: List[Number], number: Number) -> int:
-    ...
-
+    left, right = 0, len(array)
+    step = 1
+    while left < right:
+        mid = (left + right) // 2
+        if array[mid] < number:
+            left = mid + 1
+        else:
+            right = mid
+        step += 1
+    print(f"Индекс для вставки: {left}")
+    return left
 
 if __name__ == '__main__':
     A: List[Number] = [1, 2, 3, 3, 3, 5]
