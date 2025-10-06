@@ -92,5 +92,5 @@ if __name__ == "__main__":
     current_user = getpass.getuser()
     process_count(current_user)
 
-    # Пример анализа использования памяти для процесса с PID 1 (обычно это системный процесс)
+    # Пример анализа
     total_memory_usage(1)

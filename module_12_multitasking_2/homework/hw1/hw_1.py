@@ -1,6 +1,7 @@
 import requests
 import sqlite3
 import time
+import os
 from multiprocessing import Pool
 from multiprocessing.pool import ThreadPool
 
@@ -40,7 +41,8 @@ def process_pool_download():
     create_table()
     start_time = time.time()
 
-    with Pool(processes=4) as pool:
+    # Используем количество ядер системы
+    with Pool(processes=os.cpu_count()) as pool:
         results = pool.map(fetch_character, range(1, 21))
 
     valid_results = [result for result in results if result]
@@ -53,7 +55,7 @@ def process_pool_download():
     conn.commit()
     conn.close()
 
-    print(f"Пул процессов: {time.time() - start_time:.2f} сек")
+    print(f"Пул процессов ({os.cpu_count()} ядер): {time.time() - start_time:.2f} сек")
 
 
 def thread_pool_download():
@@ -61,7 +63,8 @@ def thread_pool_download():
     create_table()
     start_time = time.time()
 
-    with ThreadPool(processes=5) as pool:
+    # Для потоков можно использовать больше worker'ов, чем ядер
+    with ThreadPool(processes=os.cpu_count() * 2) as pool:
         results = pool.map(fetch_character, range(1, 21))
 
     valid_results = [result for result in results if result]
@@ -74,7 +77,7 @@ def thread_pool_download():
     conn.commit()
     conn.close()
 
-    print(f"Пул потоков: {time.time() - start_time:.2f} сек")
+    print(f"Пул потоков ({os.cpu_count() * 2} воркеров): {time.time() - start_time:.2f} сек")
 
 
 if __name__ == "__main__":

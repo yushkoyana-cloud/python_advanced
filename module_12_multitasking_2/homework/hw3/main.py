@@ -1,15 +1,12 @@
-import threading
+from threading import Semaphore, Thread
 import time
+import sys
 
-# Флаг для завершения потоков
-running = True
+sem: Semaphore = Semaphore()
 
 
 def fun1():
-    while running:  # Проверяем флаг running
-        # ... остальной код функции ...
-        if not running:  # Дополнительная проверка на всякий случай
-            break
+    while True:
         sem.acquire()
         print(1)
         sem.release()
@@ -17,26 +14,27 @@ def fun1():
 
 
 def fun2():
-    while running:  # Проверяем флаг running
-        # ... остальной код функции ...
-        if not running:
-            break
+    while True:
         sem.acquire()
         print(2)
         sem.release()
         time.sleep(0.25)
 
 
-    try:
-        t1.start()
-        t2.start()
-        # Основной поток продолжает работу, ожидая прерывания
-        while True:
-            time.sleep(0.1) # Ожидаем, пока не произойдет прерывание
-    except KeyboardInterrupt:
-        print('\nПолучено прерывание клавиатуры, завершаем потоки...')
-        global running
-        running = False # Устанавливаем флаг для завершения потоков
-        t1.join() # Ждем завершения потока t1
-        t2.join() # Ждем завершения потока t2
-        print('Потоки корректно завершены.')
+t1: Thread = Thread(target=fun1, daemon=True)
+t2: Thread = Thread(target=fun2, daemon=True)
+
+try:
+
+    t1.start()
+    t2.start()
+
+
+    # Главный поток должен продолжать работать и ждать прерывания
+    while True:
+        time.sleep(0.1)  # Короткие интервалы для быстрой реакции
+
+except KeyboardInterrupt:
+    print('\nReceived keyboard interrupt, exiting.')
+    # Демон-потоки автоматически завершатся при выходе из программы
+    sys.exit(0)
